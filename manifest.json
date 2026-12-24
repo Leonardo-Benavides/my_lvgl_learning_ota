@@ -2,11 +2,11 @@
   "schema": 1,
   "project": "my_lvgl_learning",
   "target": "esp32s3",
-  "version": "0.2.12",
+  "version": "0.2.13",
   "min_version": "0.1.0",
   "firmware": {
     "url": "https://raw.githubusercontent.com/Leonardo-Benavides/my_lvgl_learning_ota/master/firmware/my_lvgl_learning.bin",
-    "size": 1887680,
-    "sha256": "05cd499bb419785dceedaea721b2ae2a67895225042a19f819e0202b300bc51d"
+    "size": 1889600,
+    "sha256": "6988b15de7ce65b619b572e390da3a354d504411bedac1858e2702f4dcc4bc03"
   }
 }
